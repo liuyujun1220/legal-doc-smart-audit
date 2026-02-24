@@ -1,0 +1,5 @@
+{
+  "name": "Legal Doc Smart Audit",
+  "description": "A concept verification application for intelligent auditing of legal documents. It checks for statute validity, version consistency, and case fact matching.",
+  "requestFramePermissions": []
+}
